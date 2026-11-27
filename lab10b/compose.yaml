@@ -1,0 +1,18 @@
+services:
+  web:
+    image: localhost:5001/narxoz-web:v1
+    environment:
+      APP_COLOR: purple
+    restart: always
+    deploy:
+      replicas: 3
+
+  lb:
+    image: haproxy:3.0-alpine
+    volumes:
+      - ./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+    ports:
+      - "8090:80"
+      - "8404:8404"
+    depends_on:
+      - web

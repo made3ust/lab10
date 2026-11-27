@@ -1,0 +1,5 @@
+.env
+evidence/raw/
+evidence/report.html
+*.pdf
+__pycache__/
