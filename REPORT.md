@@ -3,7 +3,7 @@
 **Student:** Esbolat Madiyar  
 **Track:** Part 1 (Docker on the laptop) + Part 2 **Track B** (local `registry:2` + 3 replicas behind HAProxy, no AWS)  
 **Date:** 27 November 2026  
-**Repository:** `lab10` — (link added after the push)
+**Repository:** `lab10` — https://github.com/made3ust/lab10
 
 ## 0. Environment
 
